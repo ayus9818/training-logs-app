@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Min Treningslogg</string>
+    <string name="app_icon_desc">Appikon</string>
+
+    <string name="home">Hjem</string>
+    <string name="start_session">Start økt</string>
+    <string name="log">Logg</string>
+
+    <string name="welcome_title">Bruk appen til å logge dine treningsøkter.</string>
+    <string name="welcome_body">Gå til Start økt. Velg dato og treningsprogram. Trykk Start og gjør øvelsene. Trykk Stopp når du er ferdig.</string>
+
+    <string name="select_date">Velg dato</string>
+    <string name="choose_program">Velg treningsprogram</string>
+    <string name="exercise_screen_title">Velg dato og treningsprogram. Start tidtaking og fullfør øvelsene i treningsprogrammet.</string>
+    <string name="elapsed_time_value">Brukt tid: %1$s</string>
+    <string name="start">Start</string>
+    <string name="stop">Stopp</string>
+    <string name="exercises_in_program">Velg treningsprogram</string>
+    <string name="save_session_title">Lagre økt</string>
+    <string name="save_session_message">Ønsker du å lagre økta?</string>
+    <string name="save">Lagre</string>
+    <string name="cancel">Avbryt</string>
+    <string name="set_item">● Sett %1$d: %2$d %3$s, %4$.1f kg</string>
+    <string name="log_screen_title">Logg</string>
+    <string name="log_duration">Varighet: %1$s</string>
+</resources>
